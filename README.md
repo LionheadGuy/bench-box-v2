@@ -144,7 +144,7 @@ off. 24 AWG, rated 2 A / 100 V. They are sold singly, not in packs, so the quant
 |---|---|---|---|---|
 | [ruthex M3 heat-set inserts (100)](https://www.amazon.com/dp/B08BCRZZS3) | 33 used (+4 with the Bluetooth board, +4 with the GPS board) | all M3 mounts | $9.99 | 4.0 mm holes as printed |
 | [ruthex M2 heat-set inserts](https://www.amazon.com/dp/B088QJG676) | 8 used | BMS + modem | ~$9-10 |  |
-| [M3 button-head screw kit (Besitu, 6-35 mm)](https://www.amazon.com/dp/B0D1KQCBMT) | 1 | M3 x 6 (8), x 8 (17, +4 for the Bluetooth board), x 10 (8) | $21.99 | button heads: the holes have no countersinks |
+| [M3 button-head screw kit (Besitu, 6-35 mm)](https://www.amazon.com/dp/B0D1KQCBMT) | 1 | M3 x 6 (4), x 8 (17, +4 for the Bluetooth board), x 10 (8), x 22 (4, Stream Deck case) | $21.99 | button heads: the holes have no countersinks |
 | [M4 x 8 button-head screws](https://www.amazon.com/dp/B0FGX64FW2) | 4 | screen VESA | ~$21 (kit) | check the screen's thread depth first |
 | [M2 screws: 4 x M2 x 6 + 4 long (length to suit the BMS)](https://www.amazon.com/s?k=M2+button+head+screw+kit) | 8 | modem board, BMS | ~$10 | BMS screws go through cover, board and base plate |
 | [Hook-and-loop straps, 20 mm wide](https://www.amazon.com/s?k=20mm+hook+and+loop+battery+strap) | 2 | hold the pack | ~$7 |  |
@@ -169,7 +169,7 @@ off. 24 AWG, rated 2 A / 100 V. They are sold singly, not in packs, so the quant
 
 | Part | Qty | For | Price | Notes |
 |---|---|---|---|---|
-| [Elgato Stream Deck Module 15 Keys (10GBT9901)](https://www.elgato.com/us/en/p/stream-deck-module-15-keys) | 1 | 15 LCD keys, docked on the right wall | $129.99 | case (122 x 83 x 24 mm): print/5-stream-deck-case.3mf + 4 x M3 x 6 and 4 inserts |
+| [Elgato Stream Deck Module 15 Keys (10GBT9901)](https://www.elgato.com/us/en/p/stream-deck-module-15-keys) | 1 | 15 LCD keys, docked on the right wall | $129.99 | case (122 x 83 x 24 mm): print/5-stream-deck-case.3mf + 4 x M3 x 22 and 4 inserts |
 | [Coiled USB-A to USB-C cable, 6 ft (2-pack)](https://www.amazon.com/dp/B0CLCXWJWZ) | 1 | Stream Deck to header port P7 | $17.09 | USB-A end cut off; thread the bare wires through the case and the shell before crimping them, as both holes are printed small |
 | [Neodymium disc magnets, 10 x 3 mm (100 pack)](https://www.amazon.com/dp/B0FDQJ3WR6) | 2 | holds the case down in its cradle | $11.39 | one in the pocket in the case's bottom end block, one in the pocket in the cradle floor; both pockets are modelled for a 10 x 3 mm disc. Glue them in with OPPOSITE poles facing and check they attract before the glue sets |
 
@@ -333,8 +333,11 @@ multimeter.
    walls into its tabs. Drop the 5 button caps in through the top, lugs front-to-back, and turn each a quarter turn to
    lock. Handle (4 x M3 x 10 from inside the shell top) and feet (4 x M3 x 10 from inside the floor), stick-on rubber
    bumpers under the feet.
-7. **Stream Deck (optional):** 4 M3 inserts in the tray's end blocks, module into its case (frame on top, 4 x M3 x 6), case into the cradle on the right wall,
-   coiled cable through the slot and the hole under the cradle.
+7. **Stream Deck (optional):** 4 M3 inserts into the four holes in the underside of the frame's end rails (the frame
+   is the lid; its front face has no holes in it). Module into the tray, frame on top, then 4 x M3 x 22 up through the
+   BACK of the tray into those inserts - the heads sit on the back, which faces the box wall, so nothing stands proud
+   of the face the cradle's lips hold. Case into the cradle on the right wall, coiled cable through the slot and the
+   hole under the cradle.
 
 Opening it again is 5 screws: the screen, H5 and front plate come out as one piece. Unplug the button and rocker leads
 first.
