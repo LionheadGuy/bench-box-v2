@@ -41,7 +41,8 @@ Cooling,Noctua NF-A6x15 PWM (12 V version),2,"exhaust, top",https://www.amazon.c
 Cooling,Noctua 3-way 4-pin PWM splitter (NA-SC1),1,three fans on the H5 fan header,https://www.amazon.com/dp/B0DJPBXZ89,~$10,
 "Screws, inserts, small parts",ruthex M3 heat-set inserts (100),33 used (+4 with the Bluetooth board, +4 with the GPS board),all M3 mounts,https://www.amazon.com/dp/B08BCRZZS3,$9.99,4.0 mm holes as printed
 "Screws, inserts, small parts",ruthex M2 heat-set inserts,8 used,BMS + modem,https://www.amazon.com/dp/B088QJG676,~$9-10,
-"Screws, inserts, small parts","M3 button-head screw kit (Besitu, 6-35 mm)",1,"M3 x 6 (4), x 8 (17, +4 for the Bluetooth board), x 10 (8), x 22 (4, Stream Deck case)",https://www.amazon.com/dp/B0D1KQCBMT,$21.99,button heads: the holes have no countersinks
+"Screws, inserts, small parts","M3 button-head screw kit (Besitu, 6-35 mm)",1,"M3 x 6 (4), x 8 (17, +4 for the Bluetooth board), x 10 (8)",https://www.amazon.com/dp/B0D1KQCBMT,$21.99,button heads: the holes have no countersinks
+"Screws, inserts, small parts","M3 x 20 low-profile socket-head screws, DIN 7984 (McMaster-Carr 93070A076)",4,Stream Deck case,https://www.mcmaster.com/93070A076/,check the seller,"optional, only with the Stream Deck; the heads sit flush in counterbores, so they must be low-profile"
 "Screws, inserts, small parts",M4 x 8 button-head screws,4,screen VESA,https://www.amazon.com/dp/B0FGX64FW2,~$21 (kit),check the screen's thread depth first
 "Screws, inserts, small parts",M2 screws: 4 x M2 x 6 + 4 long (length to suit the BMS),8,"modem board, BMS",https://www.amazon.com/s?k=M2+button+head+screw+kit,~$10,"BMS screws go through cover, board and base plate"
 "Screws, inserts, small parts","Hook-and-loop straps, 20 mm wide",2,hold the pack,https://www.amazon.com/s?k=20mm+hook+and+loop+battery+strap,~$7,
@@ -51,7 +52,7 @@ Wire and connectors,"18 AWG silicone pair, tinned copper (BNTECHGO)",1,hub and 1
 Wire and connectors,Dupont crimp kit (housings + pins + crimper),1,header connections,https://www.amazon.com/s?k=dupont+crimp+kit,~$25,
 Wire and connectors,Heat-shrink kit,1,every joint,https://www.amazon.com/dp/B0C81FHPHN,$9.99,
 Printing,"ASA or ABS filament, 1 kg",1,all printed parts,https://www.amazon.com/s?k=ASA+filament+1kg,~$25,PETG for a desk-only box
-Optional: Stream Deck dock,Elgato Stream Deck Module 15 Keys (10GBT9901),1,"15 LCD keys, docked on the right wall",https://www.elgato.com/us/en/p/stream-deck-module-15-keys,$129.99,case: print/5-stream-deck-case.3mf + 4 x M3 x 22 and 4 inserts
+Optional: Stream Deck dock,Elgato Stream Deck Module 15 Keys (10GBT9901),1,"15 LCD keys, docked on the right wall",https://www.elgato.com/us/en/p/stream-deck-module-15-keys,$129.99,case: print/5-stream-deck-case.3mf + 4 x M3 x 20 low-profile and 4 inserts
 Optional: Stream Deck dock,"Neodymium disc magnets, 10 x 3 mm (100 pack)",2,holds the case down in its cradle,https://www.amazon.com/dp/B0FDQJ3WR6,~$1,"one in the case's bottom end block and one in the cradle floor; glue them in with opposite poles facing and check they attract before the glue sets"
 Optional: Stream Deck dock,Coiled USB-A to USB-C cable, 6 ft (2-pack),1,Stream Deck to header port P7,https://www.amazon.com/dp/B0CLCXWJWZ,$17.09,USB-A end cut off and crimped
 Optional: LTE,Quectel EM060K-GL LTE Cat 6 M.2 module,1,mobile data,https://www.amazon.com/dp/B0C3G833X1,$118.99,

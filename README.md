@@ -4,7 +4,7 @@ A portable, battery-powered workstation built around an **ODROID-H5** and a **10
 case with a carry handle. Think of it as a chunky, repairable laptop: USB-C charging, about 4 hours on its own battery,
 its own USB 3 hub, WiFi 6E, optional LTE, and a dock for an Elgato Stream Deck module.
 
-![Bench Box V2 in CAD: 10.1" screen, power button and rocker under it, Stream Deck dock on the right, carry handle](images/bench-box-v2-front.png)
+![Bench Box V2 in CAD: 10.1" screen, power button and rocker on top, Stream Deck dock on the right, carry handle](images/bench-box-v2-front.png)
 
 It was made for developing car infotainment systems on the bench (it runs the same x86 computer the car does), but
 nothing in it is car-specific: it is a general-purpose Windows or Linux PC.
@@ -19,7 +19,7 @@ nothing in it is car-specific: it is a general-purpose Windows or Linux PC.
 | Network | Ethernet on a keystone jack in the back wall |
 | Wireless | WiFi 6E + Bluetooth (Intel AX210); optional LTE Cat 6 (Quectel EM060K); optional Bluetooth hands-free board (calls, phone book, phone audio) |
 | Cooling | 3 Noctua fans (one in, two out), on the H5's own fan control |
-| Size | about 280 x 227 x 116 mm (W x H x D, Stream Deck dock included) + 44 mm handle |
+| Size | about 283 x 203 x 116 mm (W x H x D, Stream Deck dock included) + 44 mm handle |
 | Weight | about 2.7 kg (estimate) |
 
 > ## Status: read this first
@@ -144,7 +144,8 @@ off. 24 AWG, rated 2 A / 100 V. They are sold singly, not in packs, so the quant
 |---|---|---|---|---|
 | [ruthex M3 heat-set inserts (100)](https://www.amazon.com/dp/B08BCRZZS3) | 33 used (+4 with the Bluetooth board, +4 with the GPS board) | all M3 mounts | $9.99 | 4.0 mm holes as printed |
 | [ruthex M2 heat-set inserts](https://www.amazon.com/dp/B088QJG676) | 8 used | BMS + modem | ~$9-10 |  |
-| [M3 button-head screw kit (Besitu, 6-35 mm)](https://www.amazon.com/dp/B0D1KQCBMT) | 1 | M3 x 6 (4), x 8 (17, +4 for the Bluetooth board), x 10 (8), x 22 (4, Stream Deck case) | $21.99 | button heads: the holes have no countersinks |
+| [M3 button-head screw kit (Besitu, 6-35 mm)](https://www.amazon.com/dp/B0D1KQCBMT) | 1 | M3 x 6 (4), x 8 (17, +4 for the Bluetooth board), x 10 (8) | $21.99 | button heads: the holes have no countersinks |
+| [M3 x 20 low-profile socket-head screws, DIN 7984 (McMaster-Carr 93070A076)](https://www.mcmaster.com/93070A076/) | 4 | Stream Deck case | check the seller | optional, only with the Stream Deck; the heads sit flush in counterbores, so they must be low-profile |
 | [M4 x 8 button-head screws](https://www.amazon.com/dp/B0FGX64FW2) | 4 | screen VESA | ~$21 (kit) | check the screen's thread depth first |
 | [M2 screws: 4 x M2 x 6 + 4 long (length to suit the BMS)](https://www.amazon.com/s?k=M2+button+head+screw+kit) | 8 | modem board, BMS | ~$10 | BMS screws go through cover, board and base plate |
 | [Hook-and-loop straps, 20 mm wide](https://www.amazon.com/s?k=20mm+hook+and+loop+battery+strap) | 2 | hold the pack | ~$7 |  |
@@ -169,7 +170,7 @@ off. 24 AWG, rated 2 A / 100 V. They are sold singly, not in packs, so the quant
 
 | Part | Qty | For | Price | Notes |
 |---|---|---|---|---|
-| [Elgato Stream Deck Module 15 Keys (10GBT9901)](https://www.elgato.com/us/en/p/stream-deck-module-15-keys) | 1 | 15 LCD keys, docked on the right wall | $129.99 | case (122 x 83 x 24 mm): print/5-stream-deck-case.3mf + 4 x M3 x 22 and 4 inserts |
+| [Elgato Stream Deck Module 15 Keys (10GBT9901)](https://www.elgato.com/us/en/p/stream-deck-module-15-keys) | 1 | 15 LCD keys, docked on the right wall | $129.99 | case (125 x 84 x 24 mm): print/5-stream-deck-case.3mf + 4 x M3 x 20 low-profile and 4 inserts |
 | [Coiled USB-A to USB-C cable, 6 ft (2-pack)](https://www.amazon.com/dp/B0CLCXWJWZ) | 1 | Stream Deck to header port P7 | $17.09 | USB-A end cut off; thread the bare wires through the case and the shell before crimping them, as both holes are printed small |
 | [Neodymium disc magnets, 10 x 3 mm (100 pack)](https://www.amazon.com/dp/B0FDQJ3WR6) | 2 | holds the case down in its cradle | $11.39 | one in the pocket in the case's bottom end block, one in the pocket in the cradle floor; both pockets are modelled for a 10 x 3 mm disc. Glue them in with OPPOSITE poles facing and check they attract before the glue sets |
 
@@ -233,8 +234,8 @@ separate 4S charger and two ideal-diode modules.
 - **Battery temperature**: a 10 k NTC (103AT) taped to the pack, into J4, gives a 0-45 °C charge window. **It will not
   charge with nothing in J4.** For a bench test without the NTC, close JP2 (fixed 10 k; removes the temperature cut-out).
 - **LEDs**: green = 20 V agreed, yellow = input OK, red = charging, green = full (all dark when running on the pack).
-- **Connectors**: J1 USB-C faces out through the **back wall**; the other three point sideways across the box, so
-  their plugs go in **from the right** (the board stands on the left wall). J2 XT30 male = battery (through the BMS
+- **Connectors**: J1 USB-C faces out through the **back wall**; the other three point up, so
+  their plugs go in **from above** (the board lies flat on the floor). J2 XT30 male = battery (through the BMS
   and the pack fuse), J3 XT30 female = SYS out to the rocker switch, J4 NTC (JST PH 2-pin).
 - Charge time, 8.4 Ah pack: about 2 h with the box off (JP1 cut, 100 W charger) or 3 h (as supplied).
 
@@ -274,7 +275,7 @@ Mounting: M3 screws onto heat-set inserts in the printed box (M2 for the modem b
 
 ## Printing
 
-Any FDM printer. **The shell needs a bed of at least 285 x 230 mm** (a 300 mm class printer such as a Bambu H2D,
+Any FDM printer. **The shell needs a bed of at least 285 x 205 mm** (a 300 mm class printer such as a Bambu H2D,
 Prusa XL or a large Voron); everything else fits a 256 x 256 mm bed.
 
 **Material: ASA or ABS** (the box gets warm inside and may sit in a car). PETG works for a desk-only box. PLA is not
@@ -282,7 +283,7 @@ recommended (softens around 55 °C). 0.2 mm layers, 4 walls, 15-25 % infill. Abo
 
 | File | Parts | Supports | Notes |
 |---|---|---|---|
-| `1-shell.3mf` | the shell (frame, walls, battery bay, mounts) | **yes, on build plate only** | prints on its back; the biggest print, roughly 7-9 h |
+| `1-shell.3mf` | the shell (frame, walls, battery pocket, mounts) | **yes, on build plate only** | prints on its back; the biggest print, roughly 7-9 h |
 | `2-front-plate.3mf` | front plate (holds the screen and the H5) | no | face down |
 | `3-handle-and-feet.3mf` | handle + 2 feet | no | on their sides |
 | `3b-handle-only.3mf` | the handle alone | no | optional: for reprinting just the handle |
@@ -300,15 +301,16 @@ Tools: soldering iron with a heat-set insert tip, small screwdrivers / 2 mm hex 
 multimeter.
 
 1. **Heat-set inserts.** M3: front plate (4 on the H5 standoffs, 5 in the screw tabs), shell (4 hub standoffs on the
-   right wall, 4 converter standoffs on the right wall, 4 charger standoffs on the LEFT wall; optional: 4 Bluetooth
+   right wall, 4 converter standoffs on the right wall, 4 charger standoffs on the floor; optional: 4 Bluetooth
    board standoffs on the back wall), handle (4), feet (2 each).
-   M2: shell back wall (4 BMS standoffs, 4 modem standoffs).
+   M2: shell floor (4 BMS standoffs), shell back wall (4 modem standoffs).
 2. **Computer.** Fit RAM, the NVMe SSD (slot M2_SSD1) and the AX210 on its adapter (slot M2_SSD4) to the H5. Clip the
    two WiFi pigtails onto the AX210.
 3. **Front plate.** Screen face down on a towel, front plate on its back, 4 x M4 x 8 into the screen's VESA holes.
    H5 onto its standoffs, 4 x M3 x 6.
 4. **Shell, from the inside:**
-   - Power button (with its nut) and rocker switch into the strip under the screen, **before** the front plate goes in.
+   - Power button (from outside, its nut inside) and rocker switch (snaps in from outside) into their holes in the top,
+     left of the exhaust grilles.
    - Intake fan on the back wall, both exhaust fans in the top (Noctua's screws), blowing out.
    - The GPS board (optional) on its four standoffs on the back wall, and its pigtail to the fifth, right-hand
      antenna hole.
@@ -317,26 +319,26 @@ multimeter.
      decides what it serves - label them inside before you close the box.
    - USB hub board on its right-wall standoffs, ports through the back wall (M3 x 8).
    - Converter board on its right-wall standoffs (M3 x 8), with its two fuses.
-   - BMS standing on its long edge on the back-wall standoffs (long M2 screws through cover, board and base).
+   - BMS lying flat on its floor standoffs, behind the battery pocket (long M2 screws through cover, board and base).
    - Ethernet keystone jack: punch the patch cable's cut end down on it (T568B), feed the cable in through its opening
      in the back wall and snap the jack in from outside (this snap fit has not been test-printed yet).
    - Optional LTE modem board on its back-wall standoffs above the BMS (M2 x 6), JST end up (its SIM holder faces the wall: fit the SIM first).
    - Optional Bluetooth board on its back-wall standoffs right of the modem (M3 x 8), parts facing the front, the
      module's antenna end UP and the connectors along the bottom. The two panel sockets go in the holes below it: mic in
      on the left, line out on the right; solder a JST PH cable to each (mic: 2-pin, + to pin 1; line out: 3-pin, L / R / GND). Go by PIN: pin 1 is the black wire.
-   - Charger board on its **left-wall** standoffs (M3 x 8), standing on edge with its parts facing into the box and
-     its USB-C socket in the **back-wall** opening. Fit it before the battery, and leave its three plugs until the
-     pack and BMS are in: they face right, across the box.
-   - Battery in its pocket on the floor, in its LiPo sleeve, held by two hook-and-loop straps through the floor slots.
+   - Charger board flat on its **floor** standoffs (M3 x 8) at the right of the BMS, parts up, its USB-C socket in the
+     **back-wall** opening. Fit it before the battery; its three plugs point up.
+   - Battery standing on end against the front plate at the left, in its LiPo sleeve, in its pocket of rails, held
+     by two hook-and-loop straps through the floor slots. Its leads come out at the top.
 5. **Wire it** (next section), check every power lead's polarity with a meter **before** connecting the pack.
 6. **Close it.** Slide the front plate (screen + H5) into the shell, 5 x M3 x 8 through the top (3) and bottom (2)
    walls into its tabs. Drop the 5 button caps in through the top, lugs front-to-back, and turn each a quarter turn to
    lock. Handle (4 x M3 x 10 from inside the shell top) and feet (4 x M3 x 10 from inside the floor), stick-on rubber
    bumpers under the feet.
 7. **Stream Deck (optional):** 4 M3 inserts into the four holes in the underside of the frame's end rails (the frame
-   is the lid; its front face has no holes in it). Module into the tray, frame on top, then 4 x M3 x 22 up through the
-   BACK of the tray into those inserts - the heads sit on the back, which faces the box wall, so nothing stands proud
-   of the face the cradle's lips hold. Case into the cradle on the right wall, coiled cable through the slot and the
+   is the lid; its front face has no holes in it). Module into the tray, frame on top, then 4 x M3 x 20 low-profile screws up
+   through the BACK of the tray into those inserts - their heads sit flush in counterbores on the back, which faces
+   the box wall. The lid's lip locates in the tray's rebate, so the halves only go together one way up. Case into the cradle on the right wall, coiled cable through the slot and the
    hole under the cradle.
 
 Opening it again is 5 screws: the screen, H5 and front plate come out as one piece. Unplug the button and rocker leads
