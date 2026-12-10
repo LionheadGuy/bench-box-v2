@@ -47,6 +47,7 @@ nothing in it is car-specific: it is a general-purpose Windows or Linux PC.
 |---|---|
 | [`print/`](print) | **Slicer-ready `.3mf` files**, one per print job, parts already laid flat |
 | [`stl/`](stl) | the same parts as STL, in their assembled positions (GitHub shows them in 3D) |
+| [`cad/`](cad) | every printed part as a Fusion `.f3d` and a STEP file, material ABS, to open and change in CAD (solid bodies without the modelling history; `foot` is one foot, print two) |
 | [`bom.csv`](bom.csv) | the parts list below as a spreadsheet |
 | [`wiring/`](wiring) | wiring poster (`bench-box-v2-poster.png` / `.pdf`) and wire-by-wire sheets (open `index.html`; `wirelist.csv` lists every lead) |
 | [`images/`](images) | the pictures on this page |
@@ -280,18 +281,21 @@ Prusa XL or a large Voron); everything else fits a 256 x 256 mm bed.
 
 **Material: ASA or ABS** (the box gets warm inside and may sit in a car). PETG works for a desk-only box. PLA is not
 recommended (softens around 55 °C). 0.2 mm layers, 4 walls, 15-25 % infill. About one 1 kg spool in all (estimate).
+The weights below are the parts as SOLID ABS (from the CAD files, 1.06 g/cm³): the core build comes to about
+985 g solid, and printed with the walls and infill above it uses noticeably less, so one spool covers it with the
+optional Stream Deck case and the test pieces.
 
-| File | Parts | Supports | Notes |
-|---|---|---|---|
-| `1-shell.3mf` | the shell (frame, walls, battery pocket, mounts) | **yes, on build plate only** | prints on its back; the biggest print, roughly 7-9 h |
-| `2-front-plate.3mf` | front plate (holds the screen and the H5) | no | face down |
-| `3-handle-and-feet.3mf` | handle + 2 feet | no | on their sides |
-| `3b-handle-only.3mf` | the handle alone | no | optional: for reprinting just the handle |
-| `4-screen-button-caps.3mf` | 5 screen button caps | try without; tree supports if the small lugs droop | tiny parts: brim helps |
-| `5-stream-deck-case.3mf` | Stream Deck case tray + front frame | no | optional (only with the Stream Deck) |
-| `6-stream-deck-cradle-test.3mf` | a piece of the shell's right wall with the Stream Deck cradle | yes | optional: print it first to check your Stream Deck case slides in before printing the whole shell |
-| `7-keystone-test.3mf` | a piece of the shell's back wall with the Ethernet keystone frame | no | optional: print it first to check your keystone jack clips in, as makes differ slightly |
-| `8-battery-clamp.3mf` | the battery cap | no | top face down |
+| File | Parts | Weight (solid ABS) | Supports | Notes |
+|---|---|---|---|---|
+| `1-shell.3mf` | the shell (frame, walls, battery pocket, mounts) | 522 g | **yes, on build plate only** | prints on its back; the biggest print, roughly 7-9 h |
+| `2-front-plate.3mf` | front plate (holds the screen and the H5) | 198 g | no | face down |
+| `3-handle-and-feet.3mf` | handle + 2 feet | 238 g (handle 130, feet 54 each) | no | on their sides |
+| `3b-handle-only.3mf` | the handle alone | 130 g | no | optional: for reprinting just the handle |
+| `4-screen-button-caps.3mf` | 5 screen button caps | 1 g | try without; tree supports if the small lugs droop | tiny parts: brim helps |
+| `5-stream-deck-case.3mf` | Stream Deck case tray + front frame | 87 g (tray 65, frame 23) | no | optional (only with the Stream Deck) |
+| `6-stream-deck-cradle-test.3mf` | a piece of the shell's right wall with the Stream Deck cradle | 68 g | yes | optional: print it first to check your Stream Deck case slides in before printing the whole shell |
+| `7-keystone-test.3mf` | a piece of the shell's back wall with the Ethernet keystone frame | 5 g | no | optional: print it first to check your keystone jack clips in, as makes differ slightly |
+| `8-battery-clamp.3mf` | the battery cap | 27 g | no | top face down |
 
 After printing: ream the Stream Deck cable holes to your cable - both the one in the case and the 4 mm one in the
 shell's right wall are printed small on purpose - and clean up the screen button holes so the caps turn freely.
