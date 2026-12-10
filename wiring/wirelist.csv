@@ -43,10 +43,10 @@ C,C-005,ODROID H5,CPU fan header,,,3-way fan splitter,,FAN HEADER (4-pin PWM),pe
 C,C-006,3-way fan splitter,,,,Intake fan NF-A9x14,,INTAKE FAN,per maker,cable,TBD,
 C,C-007,3-way fan splitter,,,,Exhaust fan NF-A6x15 (1),,EXHAUST FAN 1,per maker,cable,TBD,
 C,C-008,3-way fan splitter,,,,Exhaust fan NF-A6x15 (2),,EXHAUST FAN 2,per maker,cable,TBD,off while charging with the H5 off
-C,C-009,AX210 WiFi card,,,,Antenna bulkheads,1st from the left (inside),WIFI MAIN (MHF4 to SMA),cable,cable,TBD,check the pigtails reach the back wall
-C,C-010,AX210 WiFi card,,,,Antenna bulkheads,2nd,WIFI AUX (MHF4 to SMA),cable,cable,TBD,
-C,C-011,LTE modem,,,,Antenna bulkheads,3rd,LTE MAIN (MHF4 to SMA),cable,cable,TBD,30 cm pigtails
-C,C-012,LTE modem,,,,Antenna bulkheads,4th,LTE DIV (MHF4 to SMA),cable,cable,TBD,
-C,C-013,GPS board (ours),J2,,,Antenna bulkheads,5th (right-hand),GPS ANTENNA (MHF4 to SMA),cable,cable,TBD,"active antenna, fed by the board"
+C,C-009,GPS board (ours),J2,,,Antenna bulkheads,1st from the left (inside),GPS ANTENNA (MHF4 to SMA),cable,cable,TBD,"active antenna, fed by the board; nearest the GPS board"
+C,C-010,LTE modem,,,,Antenna bulkheads,2nd,LTE MAIN (MHF4 to SMA),cable,cable,TBD,30 cm pigtails
+C,C-011,LTE modem,,,,Antenna bulkheads,3rd,LTE DIV (MHF4 to SMA),cable,cable,TBD,
+C,C-012,AX210 WiFi card,,,,Antenna bulkheads,4th,WIFI MAIN (MHF4 to SMA),cable,cable,TBD,check the pigtails reach the back wall
+C,C-013,AX210 WiFi card,,,,Antenna bulkheads,5th (right-hand),WIFI AUX (MHF4 to SMA),cable,cable,TBD,
 C,C-014,Bluetooth board (ours),J3 JST PH2,,,Mic in jack (3.5 mm),,MIC IN,cable,cable,TBD,electret mic on the module's MIC_L
 C,C-015,Bluetooth board (ours),J4,,,Line out jack (3.5 mm),,LINE OUT (H5 sound),cable,cable,TBD,the H5 has no analog audio of its own

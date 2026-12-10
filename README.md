@@ -4,7 +4,7 @@ A portable, battery-powered workstation built around an **ODROID-H5** and a **10
 case with a carry handle. Think of it as a chunky, repairable laptop: USB-C charging, about 4 hours on its own battery,
 its own USB 3 hub, WiFi 6E, optional LTE, and a dock for an Elgato Stream Deck module.
 
-![Bench Box V2 in CAD: 10.1" screen, power button and rocker on top, Stream Deck dock on the right, carry handle](images/bench-box-v2-front.png)
+![Bench Box V2 in CAD: 10.1" screen, exhaust grilles and screen buttons on top, Stream Deck dock on the right, carry handle](images/bench-box-v2-front.png)
 
 It was made for developing car infotainment systems on the bench (it runs the same x86 computer the car does), but
 nothing in it is car-specific: it is a general-purpose Windows or Linux PC.
@@ -39,7 +39,7 @@ nothing in it is car-specific: it is a general-purpose Windows or Linux PC.
 
 | Back | Inside (shell hidden, from behind) |
 |---|---|
-| ![Back: USB ports, Ethernet jack, intake grille, antenna holes](images/bench-box-v2-back.png) | ![Inside: ODROID-H5 and heatsink, three fans, USB hub, Bluetooth and LTE modem boards, BMS, battery pack, charger and converter boards](images/bench-box-v2-inside.png) |
+| ![Back: USB ports, Ethernet jack, audio sockets, intake grille, antenna holes, power button and rocker](images/bench-box-v2-back.png) | ![Inside: ODROID-H5 and heatsink, three fans, USB hub, Bluetooth and LTE modem boards, BMS, battery pack, charger and converter boards](images/bench-box-v2-inside.png) |
 
 ## What's here
 
@@ -142,13 +142,13 @@ off. 24 AWG, rated 2 A / 100 V. They are sold singly, not in packs, so the quant
 
 | Part | Qty | For | Price | Notes |
 |---|---|---|---|---|
-| [ruthex M3 heat-set inserts (100)](https://www.amazon.com/dp/B08BCRZZS3) | 33 used (+4 with the Bluetooth board, +4 with the GPS board) | all M3 mounts | $9.99 | 4.0 mm holes as printed |
+| [ruthex M3 heat-set inserts (100)](https://www.amazon.com/dp/B08BCRZZS3) | 35 used (+4 with the Bluetooth board, +4 with the GPS board) | all M3 mounts | $9.99 | 4.0 mm holes as printed |
 | [ruthex M2 heat-set inserts](https://www.amazon.com/dp/B088QJG676) | 8 used | BMS + modem | ~$9-10 |  |
-| [M3 button-head screw kit (Besitu, 6-35 mm)](https://www.amazon.com/dp/B0D1KQCBMT) | 1 | M3 x 6 (4), x 8 (17, +4 for the Bluetooth board), x 10 (8) | $21.99 | button heads: the holes have no countersinks |
+| [M3 button-head screw kit (Besitu, 6-35 mm)](https://www.amazon.com/dp/B0D1KQCBMT) | 1 | M3 x 6 (4), x 8 (19, +4 for the Bluetooth board), x 10 (8) | $21.99 | button heads: the holes have no countersinks |
 | [M3 x 20 low-profile socket-head screws, DIN 7984 (McMaster-Carr 93070A076)](https://www.mcmaster.com/93070A076/) | 4 | Stream Deck case | check the seller | optional, only with the Stream Deck; the heads sit flush in counterbores, so they must be low-profile |
 | [M4 x 8 button-head screws](https://www.amazon.com/dp/B0FGX64FW2) | 4 | screen VESA | ~$21 (kit) | check the screen's thread depth first |
 | [M2 screws: 4 x M2 x 6 + 4 long (length to suit the BMS)](https://www.amazon.com/s?k=M2+button+head+screw+kit) | 8 | modem board, BMS | ~$10 | BMS screws go through cover, board and base plate |
-| [Hook-and-loop straps, 20 mm wide](https://www.amazon.com/s?k=20mm+hook+and+loop+battery+strap) | 2 | hold the pack | ~$7 |  |
+| [Self-adhesive foam sheet, 1 mm](https://www.amazon.com/s?k=self+adhesive+foam+sheet+1mm) | 1 | pad under the battery cap | ~$7 | a 47 x 48 mm piece |
 | [Stick-on rubber feet](https://www.amazon.com/dp/B07PWCC6KP) | 4 | under the feet | $7.99 |  |
 
 ### Wire and connectors
@@ -186,7 +186,7 @@ off. 24 AWG, rated 2 A / 100 V. They are sold singly, not in packs, so the quant
 
 ### Optional: GPS
 
-The box's own GPS receiver, inside the box, with its antenna on the fifth (right-hand) bulkhead of the antenna row. In
+The box's own GPS receiver, inside the box, with its antenna on the fifth bulkhead of the antenna row (the right-hand one, seen from behind). In
 place of a USB GPS puck on one of the back USB ports: no lead hanging out of the box, 25 position fixes a second (a
 puck usually gives 1), and a backup cell so it finds its position again in seconds after being switched off.
 
@@ -291,6 +291,7 @@ recommended (softens around 55 °C). 0.2 mm layers, 4 walls, 15-25 % infill. Abo
 | `5-stream-deck-case.3mf` | Stream Deck case tray + front frame | no | optional (only with the Stream Deck) |
 | `6-stream-deck-cradle-test.3mf` | a piece of the shell's right wall with the Stream Deck cradle | yes | optional: print it first to check your Stream Deck case slides in before printing the whole shell |
 | `7-keystone-test.3mf` | a piece of the shell's back wall with the Ethernet keystone frame | no | optional: print it first to check your keystone jack clips in, as makes differ slightly |
+| `8-battery-clamp.3mf` | the battery cap | no | top face down |
 
 After printing: ream the Stream Deck cable holes to your cable - both the one in the case and the 4 mm one in the
 shell's right wall are printed small on purpose - and clean up the screen button holes so the caps turn freely.
@@ -302,34 +303,37 @@ multimeter.
 
 1. **Heat-set inserts.** M3: front plate (4 on the H5 standoffs, 5 in the screw tabs), shell (4 hub standoffs on the
    right wall, 4 converter standoffs on the right wall, 4 charger standoffs on the floor; optional: 4 Bluetooth
-   board standoffs on the back wall), handle (4), feet (2 each).
-   M2: shell floor (4 BMS standoffs), shell back wall (4 modem standoffs).
+   board and 4 GPS board standoffs on the back wall), battery cap (2, in its left edge), handle (4), feet (2 each).
+   M2: shell back wall (4 BMS standoffs, 4 modem standoffs).
 2. **Computer.** Fit RAM, the NVMe SSD (slot M2_SSD1) and the AX210 on its adapter (slot M2_SSD4) to the H5. Clip the
    two WiFi pigtails onto the AX210.
 3. **Front plate.** Screen face down on a towel, front plate on its back, 4 x M4 x 8 into the screen's VESA holes.
    H5 onto its standoffs, 4 x M3 x 6.
 4. **Shell, from the inside:**
-   - Power button (from outside, its nut inside) and rocker switch (snaps in from outside) into their holes in the top,
-     left of the exhaust grilles.
+   - Power button (from outside, its nut inside) and rocker switch (snaps in from outside) into their holes in the back
+     wall, in the top corner over the battery (top right, seen from behind).
    - Intake fan on the back wall, both exhaust fans in the top (Noctua's screws), blowing out.
-   - The GPS board (optional) on its four standoffs on the back wall, and its pigtail to the fifth, right-hand
-     antenna hole.
-   - Four antenna bulkheads in the back wall, ALL SMA and all the same: the left pair goes to the WiFi card,
-     the right pair to the LTE module. The four antennas are identical, so only the pigtail each one is on
-     decides what it serves - label them inside before you close the box.
+   - The GPS board (optional) on its four standoffs low on the back wall behind the battery, under the modem board,
+     its USB socket at the top (M3 x 8), and its pigtail to the fifth antenna hole (the right-hand one, seen from behind).
+   - Five antenna bulkheads in the back wall, ALL SMA and all the same. Seen from behind, left to right: WiFi, WiFi,
+     LTE, LTE, GPS. The four WiFi and LTE antennas are identical, so only the pigtail each one is on decides what it
+     serves - label them inside before you close the box.
    - USB hub board on its right-wall standoffs, ports through the back wall (M3 x 8).
    - Converter board on its right-wall standoffs (M3 x 8), with its two fuses.
-   - BMS lying flat on its floor standoffs, behind the battery pocket (long M2 screws through cover, board and base).
+   - BMS standing on its back-wall standoffs beside the intake fan, cover out and its plug sockets at the bottom (long
+     M2 screws through cover, board and base).
    - Ethernet keystone jack: punch the patch cable's cut end down on it (T568B), feed the cable in through its opening
      in the back wall and snap the jack in from outside (this snap fit has not been test-printed yet).
-   - Optional LTE modem board on its back-wall standoffs above the BMS (M2 x 6), JST end up (its SIM holder faces the wall: fit the SIM first).
-   - Optional Bluetooth board on its back-wall standoffs right of the modem (M3 x 8), parts facing the front, the
+   - Optional LTE modem board on its back-wall standoffs behind the battery, above the GPS board (M2 x 6), JST end up (its SIM holder faces the wall: fit the SIM first).
+   - Optional Bluetooth board on its back-wall standoffs above the BMS (M3 x 8), parts facing the front, the
      module's antenna end UP and the connectors along the bottom. The two panel sockets go in the holes below it: mic in
      on the left, line out on the right; solder a JST PH cable to each (mic: 2-pin, + to pin 1; line out: 3-pin, L / R / GND). Go by PIN: pin 1 is the black wire.
-   - Charger board flat on its **floor** standoffs (M3 x 8) at the right of the BMS, parts up, its USB-C socket in the
+   - Charger board flat on its **floor** standoffs (M3 x 8) under the BMS, parts up, its USB-C socket in the
      **back-wall** opening. Fit it before the battery; its three plugs point up.
-   - Battery standing on end against the front plate at the left, in its LiPo sleeve, in its pocket of rails, held
-     by two hook-and-loop straps through the floor slots. Its leads come out at the top.
+   - Battery standing on end against the front plate at the left, in its LiPo sleeve, in its pocket of rails, its
+     plug end at the top and its plugs facing the back wall. Stick the foam pad under the battery cap, put the cap over
+     the pack's top end (its lips down the front and right sides) and fix it with 2 x M3 x 8 through the left wall
+     into the cap's inserts. The cap leaves the back open, so the plugs go in from behind.
 5. **Wire it** (next section), check every power lead's polarity with a meter **before** connecting the pack.
 6. **Close it.** Slide the front plate (screen + H5) into the shell, 5 x M3 x 8 through the top (3) and bottom (2)
    walls into its tabs. Drop the 5 button caps in through the top, lugs front-to-back, and turn each a quarter turn to
@@ -373,7 +377,7 @@ USB-C charger ──> CHARGER BOARD ── J2 battery ── 10 A fuse ── BM
 | AX210 pigtails | WiFi bulkheads | from the antenna kit |
 | LTE module MHF4 sockets | LTE bulkheads | MHF4 to SMA pigtails |
 | GPS board J1 USB | H5 header port P5 | JST PH 4 pigtail (below) (optional) |
-| GPS board J2 antenna | the fifth (right-hand) bulkhead | MHF4 to SMA pigtail (optional) |
+| GPS board J2 antenna | the fifth bulkhead (the right-hand one, seen from behind) | MHF4 to SMA pigtail (optional) |
 
 **H5 USB ports**: USB 3.0 = hub, USB 2.0 = screen, USB 2.0 = LTE modem (optional), one USB 2.0 spare; the three
 header USB ports below are all used.
