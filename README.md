@@ -4,7 +4,7 @@ A portable, battery-powered workstation built around an **ODROID-H5** and a **10
 case with a carry handle. Think of it as a chunky, repairable laptop: USB-C charging, about 4 hours on its own battery,
 its own USB 3 hub, WiFi 6E, optional LTE, and a dock for an Elgato Stream Deck module.
 
-![Bench Box V2 in CAD: 10.1" screen, exhaust grilles and screen buttons on top, Stream Deck dock on the right, carry handle](images/bench-box-v2-front.png)
+![Bench Box V2 in CAD: 10.1" screen, exhaust grilles and screen buttons on top, Stream Deck dock on the right with the power button and rocker under it, carry handle](images/bench-box-v2-front.png)
 
 It was made for developing car infotainment systems on the bench (it runs the same x86 computer the car does), but
 nothing in it is car-specific: it is a general-purpose Windows or Linux PC.
@@ -39,7 +39,7 @@ nothing in it is car-specific: it is a general-purpose Windows or Linux PC.
 
 | Back | Inside (shell hidden, from behind) |
 |---|---|
-| ![Back: USB ports, Ethernet jack, audio sockets, intake grille, antenna holes, power button and rocker](images/bench-box-v2-back.png) | ![Inside: ODROID-H5 and heatsink, three fans, USB hub, Bluetooth and LTE modem boards, BMS, battery pack, charger and converter boards](images/bench-box-v2-inside.png) |
+| ![Back: USB ports, Ethernet jack, audio sockets, intake grille, antenna holes](images/bench-box-v2-back.png) | ![Inside: ODROID-H5 and heatsink, three fans, USB hub, Bluetooth and LTE modem boards, BMS, battery pack, charger and converter boards](images/bench-box-v2-inside.png) |
 
 ## What's here
 
@@ -302,7 +302,7 @@ Tools: soldering iron with a heat-set insert tip, small screwdrivers / 2 mm hex 
 multimeter.
 
 1. **Heat-set inserts.** M3: front plate (4 on the H5 standoffs, 5 in the screw tabs), shell (4 hub standoffs on the
-   right wall, 4 converter standoffs on the right wall, 4 charger standoffs on the floor; optional: 4 Bluetooth
+   right wall, 4 converter standoffs and 4 charger standoffs on the floor; optional: 4 Bluetooth
    board and 4 GPS board standoffs on the back wall), battery cap (2, in its left edge), handle (4), feet (2 each).
    M2: shell back wall (4 BMS standoffs, 4 modem standoffs).
 2. **Computer.** Fit RAM, the NVMe SSD (slot M2_SSD1) and the AX210 on its adapter (slot M2_SSD4) to the H5. Clip the
@@ -310,8 +310,8 @@ multimeter.
 3. **Front plate.** Screen face down on a towel, front plate on its back, 4 x M4 x 8 into the screen's VESA holes.
    H5 onto its standoffs, 4 x M3 x 6.
 4. **Shell, from the inside:**
-   - Power button (from outside, its nut inside) and rocker switch (snaps in from outside) into their holes in the back
-     wall, in the top corner over the battery (top right, seen from behind).
+   - Power button (from outside, its nut inside) and rocker switch (snaps in from outside) into their holes low in the
+     right wall, under the Stream Deck cradle: the button nearer the front, the rocker behind it.
    - Intake fan on the back wall, both exhaust fans in the top (Noctua's screws), blowing out.
    - The GPS board (optional) on its four standoffs low on the back wall behind the battery, under the modem board,
      its USB socket at the top (M3 x 8), and its pigtail to the fifth antenna hole (the right-hand one, seen from behind).
@@ -319,7 +319,8 @@ multimeter.
      LTE, LTE, GPS. The four WiFi and LTE antennas are identical, so only the pigtail each one is on decides what it
      serves - label them inside before you close the box.
    - USB hub board on its right-wall standoffs, ports through the back wall (M3 x 8).
-   - Converter board on its right-wall standoffs (M3 x 8), with its two fuses.
+   - Converter board flat on its **floor** standoffs (M3 x 8) by the right wall, parts up, its fuses and plugs toward
+     the front and the big converter block toward the back. Fit its two fuses first.
    - BMS standing on its back-wall standoffs beside the intake fan, cover out and its plug sockets at the bottom (long
      M2 screws through cover, board and base).
    - Ethernet keystone jack: punch the patch cable's cut end down on it (T568B), feed the cable in through its opening
@@ -328,7 +329,8 @@ multimeter.
    - Optional Bluetooth board on its back-wall standoffs above the BMS (M3 x 8), parts facing the front, the
      module's antenna end UP and the connectors along the bottom. The two panel sockets go in the holes below it: mic in
      on the left, line out on the right; solder a JST PH cable to each (mic: 2-pin, + to pin 1; line out: 3-pin, L / R / GND). Go by PIN: pin 1 is the black wire.
-   - Charger board flat on its **floor** standoffs (M3 x 8) under the BMS, parts up, its USB-C socket in the
+   - Charger board flat on its **floor** standoffs (M3 x 8) left of the converter board, under the computer, parts up,
+     its USB-C socket in the
      **back-wall** opening. Fit it before the battery; its three plugs point up.
    - Battery standing on end against the front plate at the left, in its LiPo sleeve, in its pocket of rails, its
      plug end at the top and its plugs facing the back wall. Stick the foam pad under the battery cap, put the cap over
