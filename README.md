@@ -289,13 +289,15 @@ optional Stream Deck case and the test pieces.
 |---|---|---|---|---|
 | `1-shell.3mf` | the shell (frame, walls, battery pocket, mounts) | 522 g | **yes, on build plate only** | prints on its back; the biggest print, roughly 7-9 h |
 | `2-front-plate.3mf` | front plate (holds the screen and the H5) | 198 g | no | face down |
-| `3-handle-and-feet.3mf` | handle + 2 feet | 238 g (handle 130, feet 54 each) | no | on their sides |
-| `3b-handle-only.3mf` | the handle alone | 130 g | no | optional: for reprinting just the handle |
+| `3-handle-and-feet.3mf` | handle + 2 feet | 238 g (handle 130, feet 54 each) | **yes for the handle, on build plate only** | the handle stands UPRIGHT, feet on their sides; the support fills the grip opening and pulls out through either end. A brim helps: the handle only touches the plate on its two feet |
+| `3b-handle-only.3mf` | the handle alone | 130 g | **yes, on build plate only** | optional: for reprinting just the handle; upright, as on plate 3 |
 | `4-screen-button-caps.3mf` | 5 screen button caps | 1 g | try without; tree supports if the small lugs droop | tiny parts: brim helps |
 | `5-stream-deck-case.3mf` | Stream Deck case tray + front frame | 87 g (tray 65, frame 23) | no | optional (only with the Stream Deck) |
 | `6-stream-deck-cradle-test.3mf` | a piece of the shell's right wall with the Stream Deck cradle | 68 g | yes | optional: print it first to check your Stream Deck case slides in before printing the whole shell |
 | `7-keystone-test.3mf` | a piece of the shell's back wall with the Ethernet keystone frame | 5 g | no | optional: print it first to check your keystone jack clips in, as makes differ slightly |
 | `8-battery-clamp.3mf` | the battery cap | 27 g | no | top face down |
+
+The handle prints standing up so that no face you see or hold comes off the textured plate: the only parts touching it are the two feet, which end up hidden against the shell top.
 
 After printing: ream the Stream Deck cable holes to your cable - both the one in the case and the 4 mm one in the
 shell's right wall are printed small on purpose - and clean up the screen button holes so the caps turn freely.
