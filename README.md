@@ -145,7 +145,7 @@ off. 24 AWG, rated 2 A / 100 V. They are sold singly, not in packs, so the quant
 |---|---|---|---|---|
 | [ruthex M3 heat-set inserts (100)](https://www.amazon.com/dp/B08BCRZZS3) | 35 used (+4 with the Bluetooth board, +4 with the GPS board) | all M3 mounts | $9.99 | 4.0 mm holes as printed |
 | [ruthex M2 heat-set inserts](https://www.amazon.com/dp/B088QJG676) | 8 used | BMS + modem | ~$9-10 |  |
-| [M3 button-head screw kit (Besitu, 6-35 mm)](https://www.amazon.com/dp/B0D1KQCBMT) | 1 | M3 x 6 (4), x 8 (19, +4 for the Bluetooth board), x 10 (8) | $21.99 | button heads: the holes have no countersinks |
+| [M3 button-head screw kit (Besitu, 6-35 mm)](https://www.amazon.com/dp/B0D1KQCBMT) | 1 | M3 x 6 (4), x 8 (14, +4 for the Bluetooth board), x 10 (8), x 12 (3), x 30 (2) | $21.99 | button heads: the holes have no countersinks. The x 12 and x 30 are the front plate's: they pass through its shims and posts |
 | [M3 x 20 low-profile socket-head screws, DIN 7984 (McMaster-Carr 93070A076)](https://www.mcmaster.com/93070A076/) | 4 | Stream Deck case | check the seller | optional, only with the Stream Deck; the heads sit flush in counterbores, so they must be low-profile |
 | [M4 x 8 button-head screws](https://www.amazon.com/dp/B0FGX64FW2) | 4 | screen VESA | ~$21 (kit) | check the screen's thread depth first |
 | [M2 screws: 4 x M2 x 6 + 4 long (length to suit the BMS)](https://www.amazon.com/s?k=M2+button+head+screw+kit) | 8 | modem board, BMS | ~$10 | BMS screws go through cover, board and base plate |
@@ -282,13 +282,13 @@ Prusa XL or a large Voron); everything else fits a 256 x 256 mm bed.
 **Material: ASA or ABS** (the box gets warm inside and may sit in a car). PETG works for a desk-only box. PLA is not
 recommended (softens around 55 °C). 0.2 mm layers, 4 walls, 15-25 % infill. About one 1 kg spool in all (estimate).
 The weights below are the parts as SOLID ABS (from the CAD files, 1.06 g/cm³): the core build comes to about
-985 g solid, and printed with the walls and infill above it uses noticeably less, so one spool covers it with the
+963 g solid, and printed with the walls and infill above it uses noticeably less, so one spool covers it with the
 optional Stream Deck case and the test pieces.
 
 | File | Parts | Weight (solid ABS) | Supports | Notes |
 |---|---|---|---|---|
 | `1-shell.3mf` | the shell (frame, walls, battery pocket, mounts) | 522 g | **yes, on build plate only** | prints on its back; the biggest print, roughly 7-9 h |
-| `2-front-plate.3mf` | front plate (holds the screen and the H5) | 198 g | no | face down |
+| `2-front-plate.3mf` | front plate (holds the screen and the H5) + 2 posts + 3 shims | 176 g (plate 170, posts 3, shims 1) | no | plate face down; the posts and shims stand up, bores vertical |
 | `3-handle-and-feet.3mf` | handle + 2 feet | 238 g (handle 130, feet 54 each) | **yes for the handle, on build plate only** | the handle stands UPRIGHT, feet on their sides; the support fills the grip opening and pulls out through either end. A brim helps: the handle only touches the plate on its two feet |
 | `3b-handle-only.3mf` | the handle alone | 130 g | **yes, on build plate only** | optional: for reprinting just the handle; upright, as on plate 3 |
 | `4-screen-button-caps.3mf` | 5 screen button caps | 1 g | try without; tree supports if the small lugs droop | tiny parts: brim helps |
@@ -343,8 +343,12 @@ multimeter.
      the pack's top end (its lips down the front and right sides) and fix it with 2 x M3 x 8 through the left wall
      into the cap's inserts. The cap leaves the back open, so the plugs go in from behind.
 5. **Wire it** (next section), check every power lead's polarity with a meter **before** connecting the pack.
-6. **Close it.** Slide the front plate (screen + H5) into the shell, 5 x M3 x 8 through the top (3) and bottom (2)
-   walls into its tabs. Drop the 5 button caps in through the top, lugs front-to-back, and turn each a quarter turn to
+6. **Close it.** Stand the two posts on the floor under the front plate's bottom tabs, over the floor's screw holes
+   (they go in FIRST: there is no room to work one into the gap afterwards). Slide the front plate (screen + H5)
+   straight back into the shell - it clears the strip below the screen and the lip above it with 0.3 mm to spare,
+   so it needs no forcing; if it fights you, something else is in the way. 2 x M3 x 30 up through the floor and the
+   posts into the bottom tabs, then a shim over each of the three top tabs and 3 x M3 x 12 down through the top wall
+   into them. Drop the 5 button caps in through the top, lugs front-to-back, and turn each a quarter turn to
    lock. Handle (4 x M3 x 10 from inside the shell top) and feet (4 x M3 x 10 from inside the floor), stick-on rubber
    bumpers under the feet.
 7. **Stream Deck (optional):** 4 M3 inserts into the four holes in the underside of the frame's end rails (the frame
